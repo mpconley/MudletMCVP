@@ -49,3 +49,7 @@ Each test names the protocol rule it pins. The specs are the executable form of 
 * Update the version in the [mfile](mfile) configuration before merging.
 
 See also [this guidance](https://mud.gesslar.dev/muddler.html) from [@gesslar](https://github.com/gesslar).
+
+# License
+
+MudletMCVP is under the [MIT License](LICENSE).
